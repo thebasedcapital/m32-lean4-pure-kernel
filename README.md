@@ -73,6 +73,9 @@ lake build Main                        # ~2h 46m on Apple M4 (10 cores), ~765 MB
 - **Phase 2 (`lake build Main`):** `exit_code=0`, `1,489` jobs, `real 9971.10s` (`2h 46m 11s`), `user 52025.50s`, `sys 32040.92s`
 - **`Main.lean` final assembly:** `1.0 s` (`Main.olean` = `1.3 MB`)
 - **Total disk usage (source + `.lake`):** `765 MB`
+- **`lean4checker` independent kernel replay (Lean `v4.37.1`):**
+  - `lean4checker MersenneLLSound`: `exit=0` (`1.06 s`)
+  - `lean4checker Main`: `exit=0` (`1.28 s`)
 - **SHA-256:**
   - `MersenneLLSound.lean`: `7a37c7963301fe7226ef8b2f74a2dd507e6a33ba922ce995fe5e76644b95ca3c`
   - `Main.lean`: `61ef1209caad49fb258652cad13616c24e0ecc3ebae184c6c1c2978770a5b888`
