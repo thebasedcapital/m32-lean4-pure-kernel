@@ -1,5 +1,7 @@
 # Pure-Kernel Formal Primality Proof of $M_{32} = 2^{756839} - 1$ (227,832 Digits) in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776316.svg)](https://doi.org/10.5281/zenodo.25776316)
+
 A **100% self-contained, zero-Mathlib, zero-`sorry`, zero-`native_decide`** formal primality proof of the 32nd Mersenne prime
 
 $$M_{32} = 2^{756839} - 1 \quad (227{,}832\text{ decimal digits})$$
