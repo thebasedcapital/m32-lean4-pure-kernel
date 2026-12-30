@@ -1,3 +1,6 @@
+> **Moved to [thebasedcapital/math/m32-lean4-pure-kernel](https://github.com/thebasedcapital/math/tree/main/m32-lean4-pure-kernel).**
+> This standalone repository is archived for historical links and citations. All active files, releases, and future math work live in [`thebasedcapital/math`](https://github.com/thebasedcapital/math).
+
 # Pure-Kernel Formal Primality Proof of $M_{32} = 2^{756839} - 1$ (227,832 Digits) in Lean 4
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776316.svg)](https://doi.org/10.5281/zenodo.25776316)
